@@ -1,5 +1,8 @@
 {
+    "name": "etudiants/ecommerce-flightphp",
+    "description": "TD e-commerce FlightPHP (Hexashop + SQLite)",
     "require": {
-        "flightphp/core": "^3.19"
+        "php": ">=7.4",
+        "flightphp/core": "^3.0"
     }
 }
