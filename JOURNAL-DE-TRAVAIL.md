@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004880| |Termine | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004880-ETU004650| |Termine | |
 | 1 | Table `categorie`, menu issu de la base | ETU004880| | en cours| |
 | 2 | Table `produit`, liste des produits d'une catégorie |ETU004880 | | non fait| |
 | 3 | Fiche produit |ETU004880 | | non fait| |
@@ -127,7 +127,7 @@ Un bloc par prompt. Copier le modèle.
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
-|---|---|---|---|---|---|---|
+|---|---|---|---transforme un sql en sqlite|-mauvais versin de sqlite3--|---|---|
 | | | | | | | |
 
 ---
